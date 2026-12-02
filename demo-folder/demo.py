@@ -1,5 +1,6 @@
-import numpy as np
-import pandas as pd
-a=numpy.array [(1,2,3)]
-b=a*2
-print(b)
+on_time_delivery=8
+threshold=10
+if on_time_delivery<=10:
+  print("delivered")
+else:
+  print("cancelled")
